@@ -138,7 +138,10 @@ Listed deliberately, so the team decides knowingly:
 
 ## 12. Lessons from practice
 
-Multiple QA engineers and automated pipelines shared a single staging environment, causing tests to fail unpredictably when one run mutated or deleted the test data another run was actively using. We containerized our test dependencies so each automated run spins up an isolated database seeded with synthetic, self-contained data via API calls, tearing it down once the suite finishes. Making tests generate their own isolated state eliminated 90% of our environment-related debugging, and we would make this our default architecture. Differently, we would invest in a standardized data-factory library earlier so writing setup scripts doesn't become repetitive boilerplate.
+**[Environment and Test Data Collision]**
+- **What happened:** [Multiple QA engineers and automated pipelines shared a single staging environment, causing tests to fail unpredictably when one run mutated or deleted the test data another run was actively using.]
+- **What I changed:** [We containerized our test dependencies so each automated run spins up an isolated database seeded with synthetic, self-contained data via API calls, tearing it down once the suite finishes. Making tests generate their own isolated state eliminated 90% of our environment-related debugging, and we would make this our default architecture.]
+- **What I'd do again, or differently:** [Differently, we would invest in a standardized data-factory library earlier so writing setup scripts doesn't become repetitive boilerplate.]  
 
 ## 13. Review
 
