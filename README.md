@@ -23,7 +23,7 @@ How I think about software quality: strategy, risk, automation, metrics, and tea
 | Automation | [Test code standards](02-automation/test-code-standards.md) | Done |
 | Metrics | [Quality metrics](03-metrics/quality-metrics.md) | Done |
 | Templates | [Bug report](04-templates/bug-report.md), [exploratory charter](04-templates/exploratory-charter.md), [definition of done](04-templates/definition-of-done.md) | Done |
-| Team | Code review checklist, onboarding guide | Planned |
+| Team | [Code review checklist](05-team/code-review-checklist.md), [onboarding guide](05-team/onboarding-guide.md) | Done |
 | Case studies | Cutting a slow regression suite | Planned |
 
 ## Working code
