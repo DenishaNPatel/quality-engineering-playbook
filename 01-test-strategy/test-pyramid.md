@@ -68,7 +68,7 @@ If the UI layer keeps growing, ask what each new test proves that a lower-level 
 - **The pyramid is a heuristic, not a law.** For a front-end-heavy application, some teams use a "testing trophy" with more integration-level checks. The principle is the same: cheaper, more precise checks first.
 - **Unit tests belong to the people who write the code.** In this sample, the application is not ours, so our suites sit at the API, UI, hybrid, accessibility and visual levels. In a real team, QE would help developers with unit-test design and review.
 - **Hybrid tests couple to implementation details.** Seeding a cart through the API depends on how the app stores it. We keep at least one fully UI-driven test as a safety net.
-- **Contract tests** can replace some end-to-end checks between services. They are planned in the [API and contract testing suite](https://github.com/DenishaNPatel/quality-engineering-playbook).
+- **Contract tests** can replace some end-to-end checks between services. They are planned in the [API and contract testing suite].
 
 ## State of the sample suite
 

@@ -16,11 +16,11 @@ How I think about software quality: strategy, risk, automation, metrics, and tea
 |---|---|---|
 | Foundations | [Principles](00-principles.md) | Done |
 | Strategy | [Test strategy for the sample product](01-test-strategy/test-strategy.md) | Done |
-| Strategy | [Risk matrix](01-test-strategy/risk-matrix.md) | Planned |
-| Strategy | [Test pyramid decisions](01-test-strategy/test-pyramid.md) | Planned |
-| Automation | What to automate (and what not to) | Planned |
-| Automation | Flaky test policy | Planned |
-| Automation | Test code standards | Planned |
+| Strategy | [Risk matrix](01-test-strategy/risk-matrix.md) | Done |
+| Strategy | [Test pyramid decisions](01-test-strategy/test-pyramid.md) | Done |
+| Automation | [What to automate (and what not to)](02-automation/what-to-automate.md) | Done |
+| Automation | [Flaky test policy](02-automation/flaky-test-policy.md) | Done |
+| Automation | [Test code standards](02-automation/test-code-standards.md) | Done |
 | Metrics | Quality metrics | Planned |
 | Templates | Bug report, exploratory charter, definition of done | Planned |
 | Team | Code review checklist, onboarding guide | Planned |
