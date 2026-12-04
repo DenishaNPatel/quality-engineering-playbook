@@ -21,7 +21,7 @@ How I think about software quality: strategy, risk, automation, metrics, and tea
 | Automation | [What to automate (and what not to)](02-automation/what-to-automate.md) | Done |
 | Automation | [Flaky test policy](02-automation/flaky-test-policy.md) | Done |
 | Automation | [Test code standards](02-automation/test-code-standards.md) | Done |
-| Metrics | Quality metrics | Planned |
+| Metrics | [Quality metrics](03-metrics/quality-metrics.md) | Done |
 | Templates | Bug report, exploratory charter, definition of done | Planned |
 | Team | Code review checklist, onboarding guide | Planned |
 | Case studies | Cutting a slow regression suite | Planned |
