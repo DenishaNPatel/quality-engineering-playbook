@@ -16,8 +16,8 @@ How I think about software quality: strategy, risk, automation, metrics, and tea
 |---|---|---|
 | Foundations | [Principles](00-principles.md) | Done |
 | Strategy | [Test strategy for the sample product](01-test-strategy/test-strategy.md) | Done |
-| Strategy | Risk matrix | Planned |
-| Strategy | Test pyramid decisions | Planned |
+| Strategy | [Risk matrix](01-test-strategy/risk-matrix.md) | Planned |
+| Strategy | [Test pyramid decisions](01-test-strategy/test-pyramid.md) | Planned |
 | Automation | What to automate (and what not to) | Planned |
 | Automation | Flaky test policy | Planned |
 | Automation | Test code standards | Planned |
